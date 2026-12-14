@@ -1,0 +1,5 @@
+{
+  "name": "lesuc",
+  "version": "0.1.0",
+  "description": "lesuc: compact hash utility for crc32 chunk (typescript)"
+}
